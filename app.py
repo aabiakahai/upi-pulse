@@ -129,7 +129,8 @@ html, body, [class*="css"] {
     border-color: #334155 !important;
     color: #F1F5F9 !important;
 }
-#MainMenu, footer, header { visibility: hidden; }
+#MainMenu, footer { visibility: hidden; }
+```
 .block-container { padding: 1.4rem 2rem 2.5rem 2rem; max-width: 1480px; }
 
 /* KPI card */
